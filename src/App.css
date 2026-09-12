@@ -89,4 +89,103 @@ button {
 
 .btn-secondary:hover {
   background-color: #f4f8fc;
+}/* --- ESTILOS DO DASHBOARD --- */
+.dashboard-container {
+  width: 100%;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-header h2 {
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  width: auto;
+  margin-top: 0;
+}
+
+.btn-danger {
+  background-color: #e74c3c; /* Vermelho do botão Sair */
+  color: white;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #c0392b;
+}
+
+.dashboard-card {
+  max-width: 100%; /* O cartão do dashboard é mais largo */
+  padding: 30px;
+}
+
+.dashboard-card h3 {
+  color: #333;
+  border-bottom: 1px solid #eaeaea;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #eaeaea;
+  border-left: 4px solid #e74c3c; /* Borda lateral vermelha (Prioridade Alta) */
+  border-radius: 6px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.task-info {
+  text-align: left;
+}
+
+.task-info h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.task-info p {
+  margin: 0 0 10px 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.task-meta {
+  font-size: 12px;
+  color: #666;
+}
+
+.task-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.task-actions input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
 }
